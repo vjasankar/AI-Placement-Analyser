@@ -88,31 +88,31 @@ def predict_placement():
 
         if placement_probability >= 50:
             print("Medium chance of placement")
+            
         else:
             print("Low chance of placement")
 
-            print("Suggestions to improve placement chances :")
+    print("Suggestions to improve placement chances :")
 
-            if cgpa < placed_students["CGPA"].mean():
-                print("- improve CGPA")
+    if cgpa < placed_students["CGPA"].mean():
+        print("- improve CGPA")
+    if internships < placed_students["Internships"].mean():
+        print("- complete more internships")
 
-            if internships < placed_students["Internships"].mean():
-                print("- complete more internships")
+    if projects < placed_students["Projects"].mean():
+        print("- build more projects")
 
-            if projects < placed_students["Projects"].mean():
-                print("- build more projects")
+    if aptitude < placed_students["AptitudeTestScore"].mean():
+        print("- improve aptitude score")
 
-            if aptitude < placed_students["AptitudeTestScore"].mean():
-                print("- improve aptitude score")
+    if softskills < placed_students["SoftSkillsRating"].mean():
+        print("- improve soft skills")
 
-            if softskills < placed_students["SoftSkillsRating"].mean():
-                print("- improve soft skills")
-
-            if training == 0:
-                print("- attend placement training")
+    if training == 0:
+        print("- attend placement training")    
 
 while True:
     predict_placement()
     choice = input("Check another student? (yes/no): ").lower()
     if choice != "yes":
-        break
+        break 
